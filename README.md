@@ -2,6 +2,14 @@
 
 Jupyter notebooks and scripts to generate a BC wildfire dataset with paired RGB and SWIR Sentinel-2 imagery for wildfire detection and classification.
 
+Author: Pi Bhor
+
+Dataset available at Kaggle: [bc-wildfire-sentinel2-dataset](https://www.kaggle.com/datasets/thekernelpanic/bc-wildfire-sentinel2-dataset)
+
+![Sentinel2](assets/sentinel2.png)
+
+> Image of Sentinel2 satellite by ESA
+
 ## Dataset Description
 
 This dataset contains paired RGB and SWIR Sentinel-2 image previews for wildfire and non-wildfire locations in British Columbia (BC), Canada.  
@@ -112,3 +120,4 @@ Any redistributed or modified versions of this dataset must also be released und
 
 - ESA / Copernicus Sentinel-2 Program
 - NASA FIRMS (Fire Information for Resource Management System)
+- [Aleksei Rozanov](https://medium.com/data-science/how-to-create-your-own-cv-dataset-using-satellite-imagery-wildfires-from-space-8295c0cca028)
